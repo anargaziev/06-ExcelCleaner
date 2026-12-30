@@ -9,6 +9,7 @@ A Python web app that cleans messy Excel files and gives back a tidy version.
 - Fills missing text with "Unknown"
 - Removes duplicate rows
 - Shows the row count before and after cleaning
+- Compares data quality before and after cleaning in a chart
 - Downloads the clean table as a new Excel file
 
 ## How to run
@@ -22,4 +23,4 @@ Upload `messy_customers.xlsx`, a small sample with made-up data.
 Choose `name` and `city` as text columns and `price` as a number column.
 
 ## Technologies
-Python, Pandas, Streamlit, openpyxl
+Python, Pandas, Streamlit, Plotly, openpyxls
