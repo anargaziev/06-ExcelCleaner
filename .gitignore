@@ -1,0 +1,4 @@
+.venv/
+.idea/
+__pycache__/
+clean_customers.xlsx
